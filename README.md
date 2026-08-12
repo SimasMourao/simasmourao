@@ -2,7 +2,7 @@
 <h3 align = "center">Estudante</h3>
 
 <p align = "center">
-  🎯Buscando oportunidades nas áreas de <b>ANÁLISE DE SOFTWARE, DESENVOLVIMENTO BACKEND E <br><br>
+  🎯Buscando oportunidades nas áreas de <b>ANÁLISE DE SOFTWARE E DESENVOLVIMENTO BACKEND<br><br>
   🦉Tenho conhecimento em <b>GML (GameMaker Language) e GameMaker Studio 2</b><br><br>
   🤓Atualmente estou estudando <b>Kotlin (Android Studio e Jetpack Compose)</b><br><br>
 </p>
@@ -11,7 +11,7 @@
 
 <h2 align = "center">🔨Pincípais projetos em andamento</h2>
 
-- [Somnya](https://github.com/SimasMourao/Somnya) -> um launcher android voltado para música, feito em kotlin e a princípio desenvolvido para rodar em console, mas eventualmente, se tornar uma aplicação android .<br>
+- [Somnya](https://github.com/SimasMourao/Somnya) -> um launcher android voltado para música, feito em kotlin e a princípio desenvolvido para rodar em console, mas eventualmente, se tornar uma aplicação android.<br>
 
 - [Spell-Factory](https://github.com/SimasMourao/spell-factory) -> um jogo de criação de feitiços modulares, construído completamente no gamemaker.<br>
 
