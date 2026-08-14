@@ -17,7 +17,7 @@
 
 > [!CAUTION]
 > No momento Spell-Factory se encontra pausado, para eu focar em projetos e linguagens mais comerciais.
-
+<!--
 <div align="center">
 
 <br>
@@ -31,3 +31,4 @@
   [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=SimasMourao&layout=donut-vertical&langs_count=4&theme=dark)](https://github-stats-extended.vercel.app/api/top-langs?username=SimasMourao&layout=donut-vertical&langs_count=4&theme=dark)
 
 </div>
+-->
