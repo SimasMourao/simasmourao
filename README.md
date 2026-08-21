@@ -11,7 +11,7 @@
 
 <h2 align = "center">🔨Pincípais projetos em andamento</h2>
 
-- [Somnya](https://github.com/SimasMourao/Somnya) -> um launcher android voltado para música, feito em kotlin e a princípio desenvolvido para rodar em console, mas eventualmente, se tornar uma aplicação android.<br>
+- [Somnya-Launcher](https://github.com/SimasMourao/Somnya) -> um launcher android voltado para música, feito em kotlin e a princípio desenvolvido para rodar em console, mas eventualmente, se tornar uma aplicação android.<br>
 
 - [Spell-Factory](https://github.com/SimasMourao/spell-factory) -> um jogo de criação de feitiços modulares, construído completamente no gamemaker.<br>
 
