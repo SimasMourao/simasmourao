@@ -4,11 +4,15 @@
 <p align = "center">
   🎯Buscando oportunidades nas áreas de <b>ANÁLISE DE SOFTWARE E DESENVOLVIMENTO BACKEND<br><br>
   🦉Tenho conhecimento em <b>GML (GameMaker Language) e GameMaker Studio 2</b><br><br>
-  🤓Atualmente estou estudando <b>Kotlin (Android Studio e Jetpack Compose)</b><br><br>
+  🤓Atualmente estou estudando <b>Kotlin (Android Studio e Jetpack Compose)</b><br>
 </p>
 
+  <div align= "center" style="display: inline_block"><br>
+  <img align="center" alt="kotlin_ion" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-plain.svg">
+  <img align="center" alt="python_icon" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-plain.svg">
+  <img align="center" alt="gml_icon" width="30" height="30" alt="gml-icon" src="https://github.com/user-attachments/assets/ed9ad482-e088-446c-bbfb-0d9fea325bae"/>
 <br>
-
+<br>
 <h2 align = "center">🔨Pincípais projetos em andamento</h2>
 
 - [Somnya-Launcher](https://github.com/SimasMourao/Somnya) -> um launcher android voltado para música, feito em kotlin e a princípio desenvolvido para rodar em console, mas eventualmente, se tornar uma aplicação android.<br>
